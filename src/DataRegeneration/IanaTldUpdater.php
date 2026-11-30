@@ -122,7 +122,7 @@ class IanaTldUpdater
      */
     public static function main(): void
     {
-        $updater = new self(new \Horde\Nls\Countries());
+        $updater = new self(new Countries());
         $updater->run();
     }
 }

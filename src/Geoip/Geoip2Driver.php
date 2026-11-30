@@ -17,6 +17,7 @@ namespace Horde\Nls\Geoip;
 
 use GeoIp2\Database\Reader;
 use GeoIp2\Exception\AddressNotFoundException;
+use Exception;
 
 /**
  * GeoIP2/GeoLite2 MMDB adapter.
@@ -61,7 +62,7 @@ class Geoip2Driver implements GeoipInterface
             ];
         } catch (AddressNotFoundException) {
             return null;
-        } catch (\Exception) {
+        } catch (Exception) {
             return null;
         }
     }

@@ -257,4 +257,4 @@ $countries = [
     'ZW' => Horde_Nls_Translation::t("Zimbabwe"),
 ];
 
-asort($countries, SORT_LOCALE_STRING);
+Horde\Util\Collation::asort($countries);

@@ -1,5 +1,7 @@
 <?php
 
+use Horde\Util\Util;
+
 /**
  * Horde optimized interface to the MaxMind IP Address->Country listing.
  *
@@ -133,7 +135,7 @@ class Horde_Nls_Geoip
      */
     public function getCountryInfo($name)
     {
-        if (Horde_Util::extensionExists('geoip')) {
+        if (Util::extensionExists('geoip')) {
             $id = @geoip_country_code_by_name($name);
             $cname = @geoip_country_name_by_name($name);
             return (!empty($id) && !empty($cname))
